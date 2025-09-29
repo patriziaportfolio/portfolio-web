@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Patrizia – Portfolio</title>
+  <link rel="icon" href="favicon_oro.ico" type="image/x-icon">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@500;600&family=Archivo+Black&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+  <!-- CSS personalizzato -->
+  <link rel="stylesheet" href="stili.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+    <div class="container">
+      <!-- Logo mobile -->
+      <a class="navbar-brand logo mx-auto d-lg-none" href="index.html#home">
+        <img src="firma.png" alt="Logo Patrizia Cavalera" class="logo-img">
+      </a>
+
+      <!-- Bottone Hamburger -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Apri/Chiudi menu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Menu -->
+      <div class="collapse navbar-collapse justify-content-between" id="navbarNav">
+        <ul class="navbar-nav">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="index.html#home">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="chi-sono.html">Chi sono</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="cv.html">CV</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="contattami.html">Contatti</a>
+          </li>
+        </ul>
+
+        <!-- Logo desktop -->
+        <a class="navbar-brand logo d-none d-lg-block mx-auto" href="index.html#home">
+          <img src="firma.png" alt="Logo Patrizia Cavalera" class="logo-img">
+        </a>
+
+        <!-- Social -->
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/patrizia-cavalera-0b7099255/" target="_blank" aria-label="LinkedIn">
+            <i class="bi bi-linkedin"></i>
+          </a>
+          <a href="https://www.instagram.com/patrizia.trailsgraphicdesign/?hl=it" target="_blank" aria-label="Instagram">
+            <i class="bi bi-instagram"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero d-flex align-items-center">
+      <div class="container">
+        <div class="row align-items-center">
+
+          <!-- Testo -->
+          <div class="col-md-6 text-center text-md-start">
+            <h1 class="hero-title">
+              Ciao, sono Patrizia! <br>
+              <span class="role">Junior UX/UI Designer</span>
+            </h1>
+            <p class="hero-subtitle" style="max-width: 90%; margin: 20px auto 0 auto;">
+              Con background in grafica e una visione centrata sulle persone. 
+              Unisco creatività e metodo per dare vita a interfacce intuitive, 
+              sostenibili ed empatiche.
+            </p>
+            <a href="contattami.html" class="btn btn-gold btn-lg mt-3">Contattami</a>
+          </div>
+
+          <!-- Foto -->
+          <div class="col-md-6 text-center mt-4 mt-md-0">
+            <div class="hero-photo">
+              <img src="hero.jpeg" alt="Foto di Patrizia Cavalera" class="oval-photo" loading="lazy">
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- CITAZIONE -->
+    <section class="quote text-center">
+      <div class="container">
+        <p class="quote-text">
+          “Il design crea la cultura. La cultura plasma i valori. <br>
+          I valori determinano il futuro.”
+        </p>
+        <span class="quote-author">Robert L. Peters</span>
+      </div>
+    </section>
+
+    <!-- SEZIONE PROGETTI -->
+    <section id="progetti" class="projects">
+      <div class="container">
+        <h2 class="section-title text-center">I miei progetti</h2>
+        <div class="row g-4">
+
+          <!-- Progetto 1 -->
+          <div class="col-md-6 col-lg-4">
+            <a href="progetti/grafica-brand-identity.pdf" target="_blank" class="project-card">
+              <img src="progetti/progetto1.jpg" alt="Anteprima progetto Grafica – Brand Guideline" loading="lazy">
+              <h3 class="project-title">Grafica – Brand Guideline</h3>
+            </a>
+          </div>
+
+          <!-- Progetto 2 -->
+          <div class="col-md-6 col-lg-4">
+            <a href="progetti/vestito-verde-copy.pdf" target="_blank" class="project-card">
+              <img src="progetti/progetto2.jpg" alt="Anteprima progetto Il Vestito Verde" loading="lazy">
+              <h3 class="project-title">Il Vestito Verde – Copywriting</h3>
+            </a>
+          </div>
+
+          <!-- Progetto 3 -->
+          <div class="col-md-6 col-lg-4">
+            <a href="progetti/ivegan-discovery.pdf" target="_blank" class="project-card">
+              <img src="progetti/progetto3.jpg" alt="Anteprima progetto iVegan" loading="lazy">
+              <h3 class="project-title">iVegan – fase Discovery</h3>
+            </a>
+          </div>
+
+          <!-- Progetto 4 -->
+          <div class="col-md-6 col-lg-4">
+            <a href="progetti/ivegan-accessibilita.pdf" target="_blank" class="project-card">
+              <img src="progetti/progetto4.jpg" alt="Anteprima progetto iVegan – Accessibilità" loading="lazy">
+              <h3 class="project-title">iVegan – Accessibilità</h3>
+            </a>
+          </div>
+
+          <!-- Progetto 5 -->
+          <div class="col-md-6 col-lg-4">
+            <a href="progetti/ivegan-wireframing.pdf" target="_blank" class="project-card">
+              <img src="progetti/progetto5.jpg" alt="Anteprima progetto iVegan – Wireframing" loading="lazy">
+              <h3 class="project-title">iVegan – Studio Wireframing</h3>
+            </a>
+          </div>
+
+          <!-- Progetto 6 -->
+          <div class="col-md-6 col-lg-4">
+            <a href="progetti/ivegan-prototipazione.pdf" target="_blank" class="project-card">
+              <img src="progetti/progetto6.jpg" alt="Anteprima progetto iVegan – Prototipazione UI" loading="lazy">
+              <h3 class="project-title">iVegan – Prototipazione UI</h3>
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container d-flex justify-content-between align-items-center flex-wrap">
+      <div class="footer-logo">
+        <img src="firma.png" alt="Patrizia Cavalera" class="footer-signature">
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html#home">Home</a>
+        <a href="chi-sono.html">Chi sono</a>
+        <a href="cv.html">CV</a>
+        <a href="contattami.html">Contattami</a>
+      </nav>
+      <div class="footer-social">
+        <a href="https://www.linkedin.com/in/patrizia-cavalera-0b7099255/" target="_blank"><i class="bi bi-linkedin"></i></a>
+        <a href="https://www.instagram.com/patrizia.trailsgraphicdesign/?hl=it" target="_blank"><i class="bi bi-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
